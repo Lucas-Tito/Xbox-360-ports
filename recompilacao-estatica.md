@@ -45,7 +45,16 @@ zerar no console.
 Dá, mas o trabalho é outro. Com decomp você tem o código-fonte com nomes, structs e tipos, então mudar algo é
 editar C legível. Com recompilação você tem funções com nome de endereço (`0x81016b18`) mexendo em registradores.
 Para mudar algo, primeiro é preciso achar onde está, fazendo engenharia reversa (Ghidra, logs, comparação de
-memória). Depois você muda de um destes jeitos:
+memória).
+
+O **Ghidra** é uma ferramenta gratuita e de código aberto de engenharia reversa, feita pela NSA. Você abre o
+executável (o ELF do jogo, por exemplo) e ele mostra o assembly e tenta reconstruir cada função como pseudo-C.
+Dá para renomear funções e variáveis, definir structs e ver quem chama quem. É assim que se descobre qual endereço
+é, por exemplo, a função que tira vida do personagem e onde vale fazer o hook. O IDA é a alternativa paga.
+Os projetos de decomp também costumam começar nele e depois reescrevem o código à mão até compilar igual ao
+original.
+
+Depois de achar, você muda de um destes jeitos:
 
 1. **Hook numa função**: injeta uma chamada para código nativo no começo de uma função recompilada, que pode
    rodar antes, mudar argumentos ou substituir tudo. O port faz isso com o Bink, o produto de matrizes e um bug
