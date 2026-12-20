@@ -36,3 +36,6 @@ mario strikes charged seria maneiro tambem
 nfsu 2
 
 https://github.com/LucasPicoli/god-hand-decomp
+
+
+Como funciona port sem decomp (recompilação estática, caso do God of War Collection): [recompilacao-estatica.md](recompilacao-estatica.md)
