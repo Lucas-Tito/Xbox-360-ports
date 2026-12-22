@@ -39,3 +39,5 @@ https://github.com/LucasPicoli/god-hand-decomp
 
 
 Como funciona port sem decomp (recompilação estática, caso do God of War Collection): [recompilacao-estatica.md](recompilacao-estatica.md)
+
+star wars clone warsa aquele dos tank/nave
